@@ -1,0 +1,30 @@
+{
+  "Senin": {
+    "kapasitas": 100,
+    "terisi": 40
+  },
+  "Selasa": {
+    "kapasitas": 100,
+    "terisi": 55
+  },
+  "Rabu": {
+    "kapasitas": 120,
+    "terisi": 70
+  },
+  "Kamis": {
+    "kapasitas": 120,
+    "terisi": 65
+  },
+  "Jumat": {
+    "kapasitas": 120,
+    "terisi": 60
+  },
+  "Sabtu": {
+    "kapasitas": 120,
+    "terisi": 110
+  },
+  "Minggu": {
+    "kapasitas": 100,
+    "terisi": 30
+  }
+}

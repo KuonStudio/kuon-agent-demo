@@ -1,0 +1,41 @@
+order_id,pelanggan,barang,tgl_order,tgl_janji_kirim,status_terakhir,tgl_status,kurir,kota
+855,Maya Putri,Topi baseball ×1,2026-11-24,2026-11-28,retur,2026-11-25,AnterAja,Jakarta
+846,Lina Marlina,Hijab voal premium ×1,2026-11-25,2026-11-29,dalam perjalanan,2026-11-28,AnterAja,Bandung
+851,Dedi Supriadi,Topi baseball ×2,2026-11-25,2026-11-28,dalam perjalanan,2026-11-25,JNE,Jakarta
+863,Maya Putri,Tas selempang ×1,2026-11-25,2026-11-29,terkirim,2026-11-28,JNE,Bekasi
+862,Bagus Firmansyah,Tas selempang ×3,2026-11-26,2026-11-29,terkirim,2026-11-28,JNE,Bandung
+866,Tuti Alawiyah,Tas selempang ×3,2026-11-26,2026-11-30,retur,2026-11-26,SiCepat,Surabaya
+867,Hendra Gunawan,Mukena rayon ×1,2026-11-26,2026-11-30,terkirim,2026-11-29,AnterAja,Bandung
+868,Fitri Rahmawati,Dompet lipat ×3,2026-11-26,2026-11-28,diproses,2026-11-29,JNE,Semarang
+879,Agus Salim,Hijab voal premium ×1,2026-11-26,2026-11-28,terkirim,2026-11-27,AnterAja,Bandung
+871,Bagus Firmansyah,Mukena rayon ×1,2026-11-27,2026-12-01,diproses,2026-11-27,J&T,Surabaya
+877,Yudi Permana,Jam tangan analog ×1,2026-11-27,2026-12-01,terkirim,2026-11-30,AnterAja,Semarang
+845,Eko Nugroho,Kemeja linen ×3,2026-11-28,2026-11-30,terkirim,2026-11-29,J&T,Bandung
+859,Rina Amelia,Tas selempang ×2,2026-11-28,2026-12-02,terkirim,2026-12-01,SiCepat,Jakarta
+865,Lina Marlina,Celana chino ×2,2026-11-28,2026-12-02,terkirim,2026-12-02,AnterAja,Depok
+874,Maya Putri,Tumbler stainless 750ml ×3,2026-11-28,2026-11-30,dalam perjalanan,2026-12-02,AnterAja,Yogyakarta
+881,Sari Wulandari,Kaos katun combed ×1,2026-11-28,2026-12-01,terkirim,2026-11-30,SiCepat,Semarang
+860,Dewi Lestari,Mukena rayon ×2,2026-11-29,2026-12-03,terkirim,2026-12-02,J&T,Yogyakarta
+848,Rudi Hartono,Sandal kulit ×1,2026-11-30,2026-12-03,dalam perjalanan,2026-12-02,J&T,Surabaya
+850,Hendra Gunawan,Hijab voal premium ×1,2026-11-30,2026-12-03,terkirim,2026-12-02,SiCepat,Jakarta
+854,Dedi Supriadi,Celana chino ×2,2026-11-30,2026-12-04,terkirim,2026-12-03,JNE,Bandung
+869,Dewi Lestari,Kemeja linen ×1,2026-11-30,2026-12-02,terkirim,2026-12-01,J&T,Depok
+870,Sari Wulandari,Dompet lipat ×3,2026-12-01,2026-12-05,diproses,2026-12-03,SiCepat,Yogyakarta
+876,Rudi Hartono,Jam tangan analog ×2,2026-12-02,2026-12-06,terkirim,2026-12-06,AnterAja,Semarang
+852,Agus Salim,Topi baseball ×1,2026-12-04,2026-12-08,retur,2026-12-08,SiCepat,Tangerang
+856,Bagus Firmansyah,Mukena rayon ×2,2026-12-04,2026-12-08,terkirim,2026-12-07,AnterAja,Surabaya
+858,Andi Pratama,Hijab voal premium ×1,2026-12-04,2026-12-08,terkirim,2026-12-07,J&T,Bandung
+875,Hendra Gunawan,Dompet lipat ×1,2026-12-04,2026-12-07,diproses,2026-12-07,SiCepat,Semarang
+878,Andi Pratama,Mukena rayon ×2,2026-12-04,2026-12-06,dalam perjalanan,2026-12-07,J&T,Bekasi
+847,Lina Marlina,Kemeja linen ×1,2026-12-06,2026-12-09,dalam perjalanan,2026-12-09,JNE,Jakarta
+873,Fitri Rahmawati,Tas selempang ×3,2026-12-06,2026-12-08,retur,2026-12-08,SiCepat,Semarang
+842,Sari Wulandari,Mukena rayon ×1,2026-12-07,2026-12-10,dalam perjalanan,2026-12-09,JNE,Bandung
+849,Rudi Hartono,Jam tangan analog ×2,2026-12-07,2026-12-09,terkirim,2026-12-09,AnterAja,Tangerang
+853,Budi Santoso,Tumbler stainless 750ml ×3,2026-12-07,2026-12-11,terkirim,2026-12-10,AnterAja,Tangerang
+864,Fitri Rahmawati,Sandal kulit ×2,2026-12-07,2026-12-10,retur,2026-12-07,AnterAja,Semarang
+880,Rudi Hartono,Kemeja linen ×2,2026-12-07,2026-12-11,terkirim,2026-12-10,AnterAja,Yogyakarta
+843,Budi Santoso,Kemeja linen ×2,2026-12-08,2026-12-11,terkirim,2026-12-11,SiCepat,Jakarta
+857,Nina Kartika,Kaos katun combed ×2,2026-12-08,2026-12-11,dalam perjalanan,2026-12-11,SiCepat,Semarang
+861,Ratna Dewi,Sandal kulit ×1,2026-12-08,2026-12-12,terkirim,2026-12-11,SiCepat,Depok
+872,Agus Salim,Tumbler stainless 750ml ×3,2026-12-08,2026-12-10,dalam perjalanan,2026-12-11,J&T,Tangerang
+844,Ratna Dewi,Tas selempang ×1,2026-12-11,2026-12-14,diproses,2026-12-11,J&T,Surabaya

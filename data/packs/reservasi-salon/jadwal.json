@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "sabtu-0900",
+    "staff": "Rani",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Dewi (coloring)"
+  },
+  {
+    "id": "sabtu-1000",
+    "staff": "Rani",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Pelanggan lain (potong rambut)"
+  },
+  {
+    "id": "sabtu-1100",
+    "staff": "Rani",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sabtu-1230",
+    "staff": "Rani",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "12:30",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "sabtu-1400",
+    "staff": "Rani",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sabtu-1600",
+    "staff": "Rani",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "16:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-senin-0900",
+    "staff": "Rani",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "rani-senin-1000",
+    "staff": "Rani",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "rani-senin-1100",
+    "staff": "Rani",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "rani-senin-1300",
+    "staff": "Rani",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "13:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "rani-senin-1400",
+    "staff": "Rani",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "14:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-senin-1530",
+    "staff": "Rani",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "rani-senin-1700",
+    "staff": "Rani",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "17:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "dewi-senin-0900",
+    "staff": "Dewi",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "09:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "dewi-senin-1000",
+    "staff": "Dewi",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "10:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "dewi-senin-1100",
+    "staff": "Dewi",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "dewi-senin-1300",
+    "staff": "Dewi",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "13:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "dewi-senin-1400",
+    "staff": "Dewi",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-senin-1530",
+    "staff": "Dewi",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "15:30",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-senin-1700",
+    "staff": "Dewi",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "sinta-senin-0900",
+    "staff": "Sinta",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-senin-1000",
+    "staff": "Sinta",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "10:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-senin-1100",
+    "staff": "Sinta",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-senin-1300",
+    "staff": "Sinta",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-senin-1400",
+    "staff": "Sinta",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-senin-1530",
+    "staff": "Sinta",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "sinta-senin-1700",
+    "staff": "Sinta",
+    "hari": "Senin",
+    "tanggal": "2026-12-07",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-selasa-0900",
+    "staff": "Rani",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "rani-selasa-1000",
+    "staff": "Rani",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "10:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "rani-selasa-1100",
+    "staff": "Rani",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "11:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "rani-selasa-1300",
+    "staff": "Rani",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "13:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "rani-selasa-1400",
+    "staff": "Rani",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-selasa-1530",
+    "staff": "Rani",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "rani-selasa-1700",
+    "staff": "Rani",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "dewi-selasa-0900",
+    "staff": "Dewi",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "dewi-selasa-1000",
+    "staff": "Dewi",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-selasa-1100",
+    "staff": "Dewi",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "dewi-selasa-1300",
+    "staff": "Dewi",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-selasa-1400",
+    "staff": "Dewi",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "dewi-selasa-1530",
+    "staff": "Dewi",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-selasa-1700",
+    "staff": "Dewi",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "17:00",
+    "durasi_menit": 30,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "sinta-selasa-0900",
+    "staff": "Sinta",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-selasa-1000",
+    "staff": "Sinta",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-selasa-1100",
+    "staff": "Sinta",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "sinta-selasa-1300",
+    "staff": "Sinta",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-selasa-1400",
+    "staff": "Sinta",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "14:00",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-selasa-1530",
+    "staff": "Sinta",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "15:30",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-selasa-1700",
+    "staff": "Sinta",
+    "hari": "Selasa",
+    "tanggal": "2026-12-08",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "rani-rabu-0900",
+    "staff": "Rani",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "rani-rabu-1000",
+    "staff": "Rani",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "10:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "rani-rabu-1100",
+    "staff": "Rani",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "rani-rabu-1300",
+    "staff": "Rani",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "rani-rabu-1400",
+    "staff": "Rani",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "rani-rabu-1530",
+    "staff": "Rani",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "rani-rabu-1700",
+    "staff": "Rani",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "17:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-rabu-0900",
+    "staff": "Dewi",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "09:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "dewi-rabu-1000",
+    "staff": "Dewi",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "10:00",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-rabu-1100",
+    "staff": "Dewi",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-rabu-1300",
+    "staff": "Dewi",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "13:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "dewi-rabu-1400",
+    "staff": "Dewi",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "14:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "dewi-rabu-1530",
+    "staff": "Dewi",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "15:30",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "dewi-rabu-1700",
+    "staff": "Dewi",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "17:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "sinta-rabu-0900",
+    "staff": "Sinta",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "sinta-rabu-1000",
+    "staff": "Sinta",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "sinta-rabu-1100",
+    "staff": "Sinta",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-rabu-1300",
+    "staff": "Sinta",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "13:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-rabu-1400",
+    "staff": "Sinta",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "14:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "sinta-rabu-1530",
+    "staff": "Sinta",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-rabu-1700",
+    "staff": "Sinta",
+    "hari": "Rabu",
+    "tanggal": "2026-12-09",
+    "mulai": "17:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "rani-kamis-0900",
+    "staff": "Rani",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-kamis-1000",
+    "staff": "Rani",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "10:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "rani-kamis-1100",
+    "staff": "Rani",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "rani-kamis-1300",
+    "staff": "Rani",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "13:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "rani-kamis-1400",
+    "staff": "Rani",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-kamis-1530",
+    "staff": "Rani",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "rani-kamis-1700",
+    "staff": "Rani",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "dewi-kamis-0900",
+    "staff": "Dewi",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-kamis-1000",
+    "staff": "Dewi",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "dewi-kamis-1100",
+    "staff": "Dewi",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "11:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "dewi-kamis-1300",
+    "staff": "Dewi",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "dewi-kamis-1400",
+    "staff": "Dewi",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-kamis-1530",
+    "staff": "Dewi",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "15:30",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "dewi-kamis-1700",
+    "staff": "Dewi",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "sinta-kamis-0900",
+    "staff": "Sinta",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-kamis-1000",
+    "staff": "Sinta",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-kamis-1100",
+    "staff": "Sinta",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "sinta-kamis-1300",
+    "staff": "Sinta",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "13:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "sinta-kamis-1400",
+    "staff": "Sinta",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "sinta-kamis-1530",
+    "staff": "Sinta",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "15:30",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "sinta-kamis-1700",
+    "staff": "Sinta",
+    "hari": "Kamis",
+    "tanggal": "2026-12-10",
+    "mulai": "17:00",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-jumat-0900",
+    "staff": "Rani",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-jumat-1000",
+    "staff": "Rani",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-jumat-1100",
+    "staff": "Rani",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "rani-jumat-1300",
+    "staff": "Rani",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "13:00",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-jumat-1400",
+    "staff": "Rani",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "rani-jumat-1530",
+    "staff": "Rani",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-jumat-1700",
+    "staff": "Rani",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "17:00",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-jumat-0900",
+    "staff": "Dewi",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-jumat-1000",
+    "staff": "Dewi",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "10:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "dewi-jumat-1100",
+    "staff": "Dewi",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "dewi-jumat-1300",
+    "staff": "Dewi",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "13:00",
+    "durasi_menit": 30,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "dewi-jumat-1400",
+    "staff": "Dewi",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "14:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "dewi-jumat-1530",
+    "staff": "Dewi",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "dewi-jumat-1700",
+    "staff": "Dewi",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "17:00",
+    "durasi_menit": 30,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "sinta-jumat-0900",
+    "staff": "Sinta",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "sinta-jumat-1000",
+    "staff": "Sinta",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "10:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "sinta-jumat-1100",
+    "staff": "Sinta",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "11:00",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-jumat-1300",
+    "staff": "Sinta",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "sinta-jumat-1400",
+    "staff": "Sinta",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-jumat-1530",
+    "staff": "Sinta",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "sinta-jumat-1700",
+    "staff": "Sinta",
+    "hari": "Jumat",
+    "tanggal": "2026-12-11",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-minggu-0900",
+    "staff": "Rani",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "rani-minggu-1000",
+    "staff": "Rani",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-minggu-1100",
+    "staff": "Rani",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "rani-minggu-1300",
+    "staff": "Rani",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "13:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "rani-minggu-1400",
+    "staff": "Rani",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "rani-minggu-1530",
+    "staff": "Rani",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "15:30",
+    "durasi_menit": 30,
+    "status": "istirahat",
+    "keterangan": "Istirahat"
+  },
+  {
+    "id": "rani-minggu-1700",
+    "staff": "Rani",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "dewi-minggu-0900",
+    "staff": "Dewi",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-minggu-1000",
+    "staff": "Dewi",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "10:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-minggu-1100",
+    "staff": "Dewi",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Hair spa"
+  },
+  {
+    "id": "dewi-minggu-1300",
+    "staff": "Dewi",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "dewi-minggu-1400",
+    "staff": "Dewi",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Creambath"
+  },
+  {
+    "id": "dewi-minggu-1530",
+    "staff": "Dewi",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "15:30",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "dewi-minggu-1700",
+    "staff": "Dewi",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "17:00",
+    "durasi_menit": 30,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-minggu-0900",
+    "staff": "Sinta",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-minggu-1000",
+    "staff": "Sinta",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "10:00",
+    "durasi_menit": 30,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "sinta-minggu-1100",
+    "staff": "Sinta",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Blow dry"
+  },
+  {
+    "id": "sinta-minggu-1300",
+    "staff": "Sinta",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "13:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-minggu-1400",
+    "staff": "Sinta",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-minggu-1530",
+    "staff": "Sinta",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "15:30",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "sinta-minggu-1700",
+    "staff": "Sinta",
+    "hari": "Minggu",
+    "tanggal": "2026-12-13",
+    "mulai": "17:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-sabtu-0900",
+    "staff": "Dewi",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "09:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Coloring"
+  },
+  {
+    "id": "dewi-sabtu-1100",
+    "staff": "Dewi",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "11:00",
+    "durasi_menit": 60,
+    "status": "terisi",
+    "keterangan": "Potong rambut"
+  },
+  {
+    "id": "dewi-sabtu-1400",
+    "staff": "Dewi",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "14:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "dewi-sabtu-1600",
+    "staff": "Dewi",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "16:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-sabtu-0900",
+    "staff": "Sinta",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "09:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  },
+  {
+    "id": "sinta-sabtu-1100",
+    "staff": "Sinta",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "11:00",
+    "durasi_menit": 45,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-sabtu-1400",
+    "staff": "Sinta",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "14:00",
+    "durasi_menit": 60,
+    "status": "kosong",
+    "keterangan": ""
+  },
+  {
+    "id": "sinta-sabtu-1600",
+    "staff": "Sinta",
+    "hari": "Sabtu",
+    "tanggal": "2026-12-12",
+    "mulai": "16:00",
+    "durasi_menit": 45,
+    "status": "terisi",
+    "keterangan": "Manicure"
+  }
+]

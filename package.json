@@ -1,0 +1,24 @@
+{
+  "name": "kuon-agent-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP sandbox demo Kuon Studio: mock MCP tools + agent loop + HTTP bridge untuk landing /demo-agentic. Semua efek simulasi in-memory.",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/tools.test.ts tests/agent.test.ts tests/http.test.ts tests/packs.test.ts tests/chat-cross-case.test.ts",
+    "mcp:check": "tsx scripts/mcp-check.ts"
+  },
+  "dependencies": {
+    "@cloudflare/containers": "^0.3.7",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.16.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.8.3"
+  }
+}

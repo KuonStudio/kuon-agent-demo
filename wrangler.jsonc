@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kuon-agent-demo",
+  "main": "cloudflare/index.ts",
+  "compatibility_date": "2026-01-02",
+  "containers": [
+    {
+      "class_name": "DemoContainer",
+      "image": "./Dockerfile",
+      "instance_type": "standard-1"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "DEMO_CONTAINER",
+        "class_name": "DemoContainer"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["DemoContainer"]
+    }
+  ]
+}
